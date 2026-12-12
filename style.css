@@ -1,0 +1,30 @@
+* {
+  font-size: 4vw;
+  font-family: Monospace;
+  --width: 95vw;
+  --height: 85vh;
+}
+
+.container {
+  width: var(--width);
+  height: var(--height);
+  border: 1vw solid #222;
+  background-color: lightyellow;
+}
+
+.fisa {
+  width: 90vw;
+  height: 9vh;
+  border: 1vw solid magenta;
+  background-color: #ebe;
+  margin-left: 2vw;
+  margin-top: 2vw;
+  font-size: 3.2vw;
+}
+
+.row {
+  font-size: 5.5vw;
+  color: indigo;
+  display: block;
+}
+

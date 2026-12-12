@@ -1,0 +1,15 @@
+const container = document.querySelector(".container");
+const sheet = document.querySelector(".sheet");
+
+for (let row = 0; row < 3; row++) {
+  const rowEl = document.createElement("div");
+  rowEl.classList.add("row");
+  rowEl.innerHTML = ``;
+  for (let fld = 0; fld < 80; fld++) {
+    const cell = document.createElement("span");
+    cell.classList.add("cell");
+    rowEl.appendChild(cell);
+  }
+  sheet.appendChild(rowEl);
+}
+
