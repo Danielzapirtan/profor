@@ -11,8 +11,11 @@ for (let row = 0; row < 24; row++) {
     cell.innerHTML = ` `;
     cell.addEventListener("click", (event) => {
       document.querySelectorAll("cell").forEach(cell1 => { cell1.removeEventListener("keydown", ()); });
-      cell.addEventListener("keydown", (event) => {
+      const inputEl = document.createElement("input[text]");
+      inputEl.addEventListener("keydown", (event) => {
         cell.innerHTML = `${event.key}`;
+      });
+      cell.appendChild(inputEl);
     });
     rowEl.appendChild(cell);
   }
