@@ -1,6 +1,6 @@
 * {
-  font-size: 4vw;
   font-family: Monospace;
+  font-size: 1.2vw;
   --width: 95vw;
   --height: 85vh;
 }
@@ -12,19 +12,17 @@
   background-color: lightyellow;
 }
 
-.fisa {
+.sheet {
+  display: block;
   width: 90vw;
-  height: 9vh;
+  height: 80vh;
   border: 1vw solid magenta;
   background-color: #ebe;
   margin-left: 2vw;
   margin-top: 2vw;
-  font-size: 3.2vw;
 }
 
 .row {
-  font-size: 5.5vw;
   color: indigo;
-  display: block;
 }
 
