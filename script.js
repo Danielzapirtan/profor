@@ -32,6 +32,7 @@ sheet.addEventListener("keydown", (event) => {
   const key = event.key;
   if (key.length === 1) {
     sheet.innerHTML += `${key}`;
+	  alert(key);
   } else if (key === 'Enter') {
     sheet.innerHTML += `\n`;
   } else if (key === 'Tab') {
