@@ -7,6 +7,13 @@ let sheetInfo = ``;
 save.addEventListener("click", (event) => {
   event.preventDefault();
   sheetInfo = sheet.innerHTML;
+  localStorage.setItem("sheet", sheetInfo);
+});
+
+load.addEventListener("click", (event) => {
+  event.preventDefault();
+  sheetInfo = localStorage.setItem("sheet");
+  sheet.innerHTML = `${sheetInfo}`;
 });
 
 sheet.addEventListener("keydown", (event) => {
