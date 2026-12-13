@@ -1,7 +1,7 @@
 const container = document.querySelector(".container");
 const sheet = document.querySelector(".sheet");
 
-for (let row = 0; row < 60; row++) {
+for (let row = 0; row < 24; row++) {
   const rowEl = document.createElement("div");
   rowEl.classList.add("row");
   rowEl.innerHTML = ``;
