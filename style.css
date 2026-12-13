@@ -25,7 +25,7 @@ button {
   margin-left: 2vw;
   margin-top: 2vw;
   margin-right: 2vw;
-  white-space: pre-line;
+  white-space: pre;
   cursor: pointer;
   overflow-y: auto;
   overflow-x: auto;
