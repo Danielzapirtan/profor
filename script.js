@@ -30,7 +30,7 @@ save.addEventListener("click", (event) => {
 sheet.addEventListener("keydown", (event) => {
   event.preventDefault();
   const key = event.key;
-  if (key.length === 1) {
+  if (key.length === 1 && key !== "Backspace") {
     sheet.innerHTML += `${key}`;
   } else if (key === 'Enter') {
     sheet.innerHTML += `\n`;
