@@ -1,6 +1,7 @@
 const container = document.querySelector(".container");
 const sheet = document.querySelector(".sheet");
 const save = document.querySelector(".save");
+const load = document.querySelector(".load");
 
 let sheetInfo = ``;
 
