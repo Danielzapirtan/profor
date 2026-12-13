@@ -37,5 +37,6 @@ sheet.addEventListener("keydown", (event) => {
   } else if (key === "Tab") {
     sheet.innerHTML += `\t`;
   }
+  sheetInfo = sheet.innerHTML;
 });
 
