@@ -21,6 +21,7 @@ button {
   display: block;
   border: 1vw solid magenta;
   background-color: #ebe;
+  width: 90vw;
   margin-left: 2vw;
   margin-top: 2vw;
   white-space: pre;
