@@ -10,8 +10,8 @@ for (let row = 0; row < 24; row++) {
     cell.classList.add("cell");
     cell.innerHTML = ` `;
     rowEl.appendChild(cell);
-    cell.addEventListener("keydown", (event), {
-      event.preventDefault();
+    cell.addEventListener("keydown", (event) => {
+      alert(10);
       cell.innerHTML = `${event.key}`;
     });
   }
