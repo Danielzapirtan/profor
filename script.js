@@ -4,6 +4,9 @@ const save = document.querySelector(".save");
 const load = document.querySelector(".load");
 
 let sheetInfo = ``;
+if (!localStorage.getItem("sheet")) {
+  localStorage.setItem("sheet", sheetInfo);
+}
 
 save.addEventListener("click", (event) => {
   event.preventDefault();
