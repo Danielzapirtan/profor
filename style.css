@@ -12,6 +12,11 @@
   background-color: lightyellow;
 }
 
+button {
+  color: white;
+  background-color: #55aa55;
+}
+
 .sheet {
   display: block;
   border: 1vw solid magenta;
