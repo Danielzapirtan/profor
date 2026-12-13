@@ -31,14 +31,14 @@ sheet.addEventListener("keydown", (event) => {
   event.preventDefault();
   const key = event.key;
   if (key.length === 1) {
-    sheet.innerHTML += `${key}`;
+    sheetInfo += `${key}`;
   } else if (key === "Enter") {
-    sheet.innerHTML += `\n`;
+    sheetInfo += `\n`;
   } else if (key === "Tab") {
-    sheet.innerHTML += `\t`;
+    sheetInfo += `\t`;
   } else if (key === "Backspace") {
     alert("Backspace is disabled!");
   }
-  sheetInfo = sheet.innerHTML;
+  sheet.innerHTML = `${sheetInfo}`;
 });
 
