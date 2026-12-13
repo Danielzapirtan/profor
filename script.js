@@ -1,23 +1,30 @@
 const container = document.querySelector(".container");
 const sheet = document.querySelector(".sheet");
-const save = document.querySelector(".save");
+const clear = document.querySelector(".clear");
 const load = document.querySelector(".load");
+const save = document.querySelector(".save");
 
 let sheetInfo = ``;
 if (!localStorage.getItem("sheet")) {
   localStorage.setItem("sheet", sheetInfo);
 }
 
-save.addEventListener("click", (event) => {
+clear.addEventListener("click", (event) => {
   event.preventDefault();
-  sheetInfo = sheet.innerHTML;
-  localStorage.setItem("sheet", sheetInfo);
+  sheetInfo = ``;
+  sheet.innerHTML = `${sheetInfo}`;
 });
 
 load.addEventListener("click", (event) => {
   event.preventDefault();
   sheetInfo = localStorage.getItem("sheet");
   sheet.innerHTML = `${sheetInfo}`;
+});
+
+save.addEventListener("click", (event) => {
+  event.preventDefault();
+  sheetInfo = sheet.innerHTML;
+  localStorage.setItem("sheet", sheetInfo);
 });
 
 sheet.addEventListener("keydown", (event) => {
