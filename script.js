@@ -33,7 +33,7 @@ sheet.addEventListener("keydown", (event) => {
   if (key !== "Backspace")
   if (key.length === 1) {
     sheet.innerHTML += `${key}`;
-  } else if (key === 'Enter') {
+  } else if (key === "Enter") {
     sheet.innerHTML += `\n`;
   } else if (key === 'Tab') {
     sheet.innerHTML += `\t`;
