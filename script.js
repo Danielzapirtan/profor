@@ -8,7 +8,7 @@ for (let row = 0; row < 24; row++) {
   for (let fld = 0; fld < 80; fld++) {
     const cell = document.createElement("span");
     cell.classList.add("cell");
-    cell.innerHTML = `${(fld + 1) % 10}`;
+    cell.innerHTML = ` `;
     rowEl.appendChild(cell);
   }
   sheet.appendChild(rowEl);

@@ -14,12 +14,13 @@
 
 .sheet {
   display: block;
-  width: 90vw;
-  height: 80vh;
+  width: 75vw;
+  height: 77vh;
   border: 1vw solid magenta;
   background-color: #ebe;
   margin-left: 2vw;
   margin-top: 2vw;
+  white-space: pre;
 }
 
 .row {
