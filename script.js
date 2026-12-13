@@ -38,7 +38,7 @@ sheet.addEventListener("keydown", (event) => {
   } else if (key === "Tab") {
     sheet.innerHTML += `\t`;
   } else if (key === "Backspace") {
-    alert("error!");
+    alert("Backspace is disabled!");
   }
   sheetInfo = sheet.innerHTML;
 });
