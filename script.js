@@ -2,10 +2,22 @@ const container = document.querySelector(".container");
 const sheet = document.querySelector(".sheet");
 const save = document.querySelector(".save");
 
-let sheetInfo;
+let sheetInfo = ``;
 
 save.addEventListener("click", (event) => {
   event.preventDefault();
   sheetInfo = sheet.innerHTML;
+});
+
+sheet.addEventListener("keydown", (event) => {
+  event.preventDefault();
+  const key = event.key;
+  if (key.length === 1) {
+    sheet.innerHTML += `${key}`;
+  } else if (key == 'Enter') {
+    sheet.innerHTML += `\n`;
+  } else if (key == 'Tab') {
+    sheet.innerHTML += `\t`;
+  }
 });
 
