@@ -12,7 +12,7 @@ save.addEventListener("click", (event) => {
 
 load.addEventListener("click", (event) => {
   event.preventDefault();
-  sheetInfo = localStorage.setItem("sheet");
+  sheetInfo = localStorage.getItem("sheet");
   sheet.innerHTML = `${sheetInfo}`;
 });
 
