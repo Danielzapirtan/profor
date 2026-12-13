@@ -9,11 +9,12 @@ for (let row = 0; row < 24; row++) {
     const cell = document.createElement("span");
     cell.classList.add("cell");
     cell.innerHTML = ` `;
-    rowEl.appendChild(cell);
-    cell.addEventListener("keydown", (event) => {
-      alert(10);
-      cell.innerHTML = `${event.key}`;
+    cell.addEventListener("click", (event) => {
+      document.querySelectorAll("cell").forEach(cell1 => { cell1.removeEventListener("keydown", ()); });
+      cell.addEventListener("keydown", (event) => {
+        cell.innerHTML = `${event.key}`;
     });
+    rowEl.appendChild(cell);
   }
   sheet.appendChild(rowEl);
 }
