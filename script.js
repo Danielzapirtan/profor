@@ -41,5 +41,6 @@ sheet.addEventListener("keydown", (event) => {
   }
   sheet.innerHTML = `${sheetInfo}`;
   sheet.setSelectionRange(sheetInfo.length, sheetInfo.length);
+  sheet.scrollTop = sheet.scrollHeight;
 });
 
