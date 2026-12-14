@@ -40,5 +40,6 @@ sheet.addEventListener("keydown", (event) => {
     alert("Backspace is disabled!");
   }
   sheet.innerHTML = `${sheetInfo}`;
+  sheet.setSelectionRange(sheetInfo.length, sheetInfo.length);
 });
 
