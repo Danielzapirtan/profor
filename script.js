@@ -4,6 +4,7 @@ const load = document.querySelector(".load");
 const save = document.querySelector(".save");
 
 let sheetInfo = ``;
+sheet.innerHTML = `${sheetInfo}`;
 if (!localStorage.getItem("sheet")) {
   localStorage.setItem("sheet", sheetInfo);
 }
