@@ -1,4 +1,3 @@
-const container = document.querySelector(".container");
 const sheet = document.querySelector(".sheet");
 const clear = document.querySelector(".clear");
 const load = document.querySelector(".load");
