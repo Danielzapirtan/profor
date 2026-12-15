@@ -7,11 +7,13 @@ import android.content.res.ColorStateList;
 import android.graphics.Color;
 import android.graphics.Typeface;
 import android.graphics.drawable.GradientDrawable;
+import android.os.Build;
 import android.os.Bundle;
 import android.text.InputType;
 import android.view.Gravity;
 import android.view.KeyEvent;
 import android.view.View;
+import android.view.WindowInsets;
 import android.view.inputmethod.EditorInfo;
 import android.view.inputmethod.InputConnection;
 import android.view.inputmethod.InputConnectionWrapper;
@@ -29,10 +31,42 @@ public class MainActivity extends Activity {
     protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
 
+        if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.R) {
+            getWindow().setDecorFitsSystemWindows(false);
+        }
+
         LinearLayout outer = new LinearLayout(this);
-        outer.setPadding(dp(8), dp(8), dp(8), dp(8));
         outer.setBackgroundColor(Color.rgb(34, 34, 34));
         outer.setOrientation(LinearLayout.VERTICAL);
+        int basePadding = dp(8);
+        outer.setPadding(basePadding, basePadding, basePadding, basePadding);
+        outer.setOnApplyWindowInsetsListener((view, insets) -> {
+            int leftInset;
+            int topInset;
+            int rightInset;
+            int bottomInset;
+            if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.R) {
+                android.graphics.Insets systemBars =
+                        insets.getInsets(WindowInsets.Type.systemBars());
+                android.graphics.Insets ime =
+                        insets.getInsets(WindowInsets.Type.ime());
+                leftInset = systemBars.left;
+                topInset = systemBars.top;
+                rightInset = systemBars.right;
+                bottomInset = Math.max(systemBars.bottom, ime.bottom);
+            } else {
+                leftInset = insets.getSystemWindowInsetLeft();
+                topInset = insets.getSystemWindowInsetTop();
+                rightInset = insets.getSystemWindowInsetRight();
+                bottomInset = insets.getSystemWindowInsetBottom();
+            }
+            view.setPadding(
+                    basePadding + leftInset,
+                    basePadding + topInset,
+                    basePadding + rightInset,
+                    basePadding + bottomInset);
+            return insets;
+        });
 
         LinearLayout container = new LinearLayout(this);
         container.setPadding(dp(8), dp(8), dp(8), dp(8));
