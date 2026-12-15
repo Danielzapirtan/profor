@@ -1,6 +1,7 @@
 * {
   font-family: Monospace;
-  font-size: 1.5vw;
+  /* 1.5vw alone is ~5.6px on a phone; keep it readable on mobile. */
+  font-size: clamp(16px, 1.5vw, 28px);
   --width: 95vw;
   --height: 85vh;
 }
@@ -27,7 +28,7 @@ button {
   margin-right: 2vw;
   white-space: pre;
   cursor: pointer;
-  overflow-x: none;
-  overflow-y: none;
+  overflow-x: auto;
+  overflow-y: auto;
 }
 

@@ -1,6 +1,6 @@
 # Formular programare (profor)
 
-An append-only scheduling-form sheet ("Formular programare" in Romanian), implemented twice: as a static web page and as a native Android app. Both show a single monospace sheet with **Clear**, **Load**, and **Save** buttons. Typing only ever appends at the end — Backspace is disabled and shows a "Backspace is disabled!" warning instead of deleting.
+A one-way vintage coder's form sheet — append-only, no corrections, by design, like filling in a paper coding form ("Formular programare" is the sheet's printed title). Implemented twice: as a static web page and as a native Android app. Both show a single monospace sheet with **Clear**, **Load**, and **Save** buttons. Typing only ever appends at the end — Backspace is disabled and shows a "Backspace is disabled!" warning instead of deleting.
 
 ## Web version
 
@@ -14,7 +14,7 @@ Then use `http://localhost:8000/`. The sheet is stored in the browser's `localSt
 
 ## Android version
 
-A native Java app in `android/` (package `ro.profor.formular`, compile/target SDK 35, min SDK 23, Android Gradle Plugin 8.7.3, Gradle 8.9 wrapper). The UI is built programmatically in `MainActivity.java` — there are no layout XML files. It mirrors the web version, including the disabled Backspace, and stores the sheet in the activity's private preferences under the key `sheet`.
+A native Java app in `android/` (package `ro.profor.formular`, compile/target SDK 35, min SDK 23, Android Gradle Plugin 8.7.3, Gradle 8.9 wrapper). The UI is built programmatically in `MainActivity.java` — there are no layout XML files. It follows the same one-way idea, including the disabled Backspace — though enforcement still differs from the web version in places (for example around hardware keyboards) — and stores the sheet in the activity's private preferences under the key `sheet`.
 
 Build with Android Studio, or from the command line:
 
