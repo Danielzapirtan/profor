@@ -1,6 +1,6 @@
 # Formular programare (profor)
 
-An append-only scheduling-form sheet ("Formular programare" in Romanian), implemented twice: as a static web page and as a native Android app. Both show a single monospace sheet with **Clear**, **Load**, and **Save** buttons. Typing only ever appends at the end — Backspace is disabled and shows a "Backspace is disabled!" warning instead of deleting.
+An append-only coding-form sheet ("Formular programare" in Romanian), implemented twice: as a static web page and as a native Android app. Both show a single monospace sheet with **Clear**, **Load**, and **Save** buttons. Typing only ever appends at the end — Backspace is disabled and shows a "Backspace is disabled!" warning instead of deleting.
 
 ## Web version
 
